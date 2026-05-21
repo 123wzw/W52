@@ -1,0 +1,10 @@
+[package]
+name = "embedded-graphics"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "embedded_graphics"
+path = "src/lib.rs"
+
+[dependencies]
